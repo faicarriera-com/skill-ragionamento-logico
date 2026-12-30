@@ -38,6 +38,7 @@ Scarica il repo come ZIP (pulsante **Code → Download ZIP**) e caricalo in *Imp
 > Ho la preselettiva tra tre settimane: 40 quesiti in 60 minuti, metà logica e metà situazionali. Spiegami le negazioni con "se… allora", poi fammi 10 quesiti a tempo, uno alla volta, con correzione.
 
 ## Le altre skill di FaiCarriera
+- [Diritto amministrativo](https://github.com/faicarriera-com/skill-diritto-amministrativo)
 - [Diritto costituzionale](https://github.com/faicarriera-com/skill-diritto-costituzionale)
 - [Diritto privato](https://github.com/faicarriera-com/skill-diritto-privato)
 
