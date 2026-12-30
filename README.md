@@ -38,9 +38,12 @@ Scarica il repo come ZIP (pulsante **Code → Download ZIP**) e caricalo in *Imp
 > Ho la preselettiva tra tre settimane: 40 quesiti in 60 minuti, metà logica e metà situazionali. Spiegami le negazioni con "se… allora", poi fammi 10 quesiti a tempo, uno alla volta, con correzione.
 
 ## Le altre skill di FaiCarriera
-- [Diritto amministrativo](https://github.com/faicarriera-com/skill-diritto-amministrativo)
 - [Diritto costituzionale](https://github.com/faicarriera-com/skill-diritto-costituzionale)
 - [Diritto privato](https://github.com/faicarriera-com/skill-diritto-privato)
+- [Diritto amministrativo](https://github.com/faicarriera-com/skill-diritto-amministrativo)
+- [Enti locali (TUEL)](https://github.com/faicarriera-com/skill-enti-locali)
+- [Pubblico impiego](https://github.com/faicarriera-com/skill-pubblico-impiego)
+- [Anticorruzione e trasparenza](https://github.com/faicarriera-com/skill-anticorruzione-trasparenza)
 
 Trovi tutto su [github.com/faicarriera-com](https://github.com/faicarriera-com). Su [faicarriera.com](https://faicarriera.com/?utm_source=github&utm_medium=referral&utm_campaign=skill-ragionamento-logico) trovi i bandi di concorso aggiornati, i quiz e il tutor AI completo.
 
